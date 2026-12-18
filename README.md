@@ -2,7 +2,7 @@
 
 Next.js 15 (App Router) + TypeScript, no UI framework, plain CSS tokens. Free-tier friendly: images are pre-sized, nothing uses Vercel's image optimiser, and the 3D viewer loads only on tap.
 
-## Edit the content
+##  Edit the content
 Everything the page says lives in two files:
 - `src/content/data.ts`: communities, services, case studies, reviews, FAQ.
 - `src/lib/site.ts`: links, Cal.com URL, Discord ID, the "Ask Claude" prompt.
